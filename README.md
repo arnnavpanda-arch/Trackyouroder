@@ -19,7 +19,7 @@ A production-ready REST API and real-time Socket.IO backend built for the **Trac
 
 Connected to your cluster using:
 ```env
-MONGODB_URI=mongodb+srv://bookpujaconnect_db_user:M3YQ5Vqw19a2LBVH@cluster0.b52rwhb.mongodb.net/pujaconnect?retryWrites=true&w=majority&appName=Cluster0
+MONGODB_URI=
 ```
 
 ---
