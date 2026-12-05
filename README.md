@@ -101,7 +101,7 @@ Base URL: `http://localhost:5001/api`
 
 ## ⚡ Socket.IO Real-Time Events
 
-Connected on: `ws://localhost:5001`
+Connected on: 'https://trackyouroder.vercel.app'
 
 - `orderCreated` — Emitted when a new order is created
 - `orderStatusUpdated` — Emitted when an order changes status, is verified, or fee is updated
