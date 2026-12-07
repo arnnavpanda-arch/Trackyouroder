@@ -200,15 +200,7 @@ npm run build
 
 ---
 
-## Default Seeded Demo Accounts
 
-When connected to a fresh database (`server/utils/seed.js`), default demo accounts are seeded automatically:
-
-| Role | Email | Password |
-| :--- | :--- | :--- |
-| **Super Admin** | `admin@demo.com` | `admin123` |
-| **Delivery Agent** | `agent@demo.com` | `agent123` |
-| **Customer** | `user@demo.com` | `user123` |
 
 *(District Admin logins can be created and managed directly from the Super Admin Dashboard under **District Admin Role & Credential Management**.)*
 
